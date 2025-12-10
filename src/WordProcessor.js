@@ -320,7 +320,11 @@ class WordProcessor {
       if (className.includes('ds-markdown-html') ||
           className.includes('ds-button') ||
           className.includes('code-info-button') ||
-          tag === 'button') {
+          className.includes('ds-icon-button') ||
+          className.includes('puretext-') ||
+          node.getAttribute && node.getAttribute('data-puretext-ui') !== null ||
+          tag === 'button' ||
+          node.getAttribute && node.getAttribute('role') === 'button') {
         return '';
       }
       
@@ -1475,7 +1479,10 @@ ${bodyHtml}
       
       if (className.includes('md-code-block-banner') || 
           className.includes('ds-button') ||
-          className.includes('code-info-button')) {
+          className.includes('code-info-button') ||
+          className.includes('ds-icon-button') ||
+          className.includes('puretext-') ||
+          (node.getAttribute && (node.getAttribute('role') === 'button' || node.getAttribute('data-puretext-ui') !== null))) {
         return [];
       }
       

@@ -571,9 +571,11 @@ class ButtonInjector {
                     const buildGroup = () => {
                         const buttonGroup = document.createElement('div');
                         buttonGroup.className = 'puretext-button-group';
+                        buttonGroup.setAttribute('data-puretext-ui', 'true');
                         buttonGroup.style.display = 'inline-flex';
                         buttonGroup.style.alignItems = 'center';
                         buttonGroup.style.gap = '4px';
+                        buttonGroup.style.height = '24px';
 
                         // 复制
                         const onCopy = async () => {

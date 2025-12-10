@@ -374,8 +374,8 @@ class ClipboardManager {
    * @param {HTMLElement} cloned - 克隆的DOM元素
    */
   static removeUnwantedElements(cloned) {
-    // 移除复制按钮
-    cloned.querySelectorAll('.puretext-copy-btn, .puretext-button-container').forEach(el => el.remove());
+    // 移除复制/下载按钮及其容器
+    cloned.querySelectorAll('.puretext-copy-btn, .puretext-button-container, .puretext-button-group').forEach(el => el.remove());
     
     // 移除操作按钮
     cloned.querySelectorAll('button, [role="button"]').forEach(button => {

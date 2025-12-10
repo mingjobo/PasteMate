@@ -308,10 +308,9 @@ class PaymentModal {
     applyPaymentPageStyles() {
         const style = document.createElement('style');
         style.textContent = `
-            @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap');
             
             .pixel-font {
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
                 font-weight: 600;
                 font-size: 14px;
                 line-height: 1.4;
@@ -338,7 +337,7 @@ class PaymentModal {
                 font-weight: 600;
                 cursor: pointer;
                 transition: all 0.2s ease;
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
                 box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
             }
             
@@ -422,7 +421,7 @@ class PaymentModal {
                 color: #1a1a1a;
                 margin: 0 0 16px 0;
                 line-height: 1.3;
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
             }
             
             .pixel-badge {
@@ -491,7 +490,7 @@ class PaymentModal {
                 cursor: pointer;
                 transition: all 0.2s ease;
                 position: relative;
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
                 box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
             }
             
@@ -581,7 +580,7 @@ class PaymentModal {
                 font-size: 18px;
                 font-weight: 600;
                 color: #1a1a1a;
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
             }
             
             .contact-hero {
@@ -643,7 +642,7 @@ class PaymentModal {
                 font-weight: 600;
                 color: #1a1a1a;
                 margin: 0;
-                font-family: 'Inter', 'PingFang SC', sans-serif;
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
             }
             
             /* 小红书卡片 - 简化布局 */
